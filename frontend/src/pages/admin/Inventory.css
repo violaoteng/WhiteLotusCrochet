@@ -1,0 +1,40 @@
+
+/* INVENTORY PAGE */
+
+.admin-inventory-page {
+  color: var(--text-dark);
+}
+
+.inventory-stat-card {
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.inventory-stat-card p {
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.inventory-stat-card h3 {
+  color: var(--dark-green);
+  font-weight: 700;
+}
+
+.inventory-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+}
+
+.inventory-status.stock-good {
+  background-color: #e5f2e5;
+  color: #387442;
+}
+
+.inventory-status.stock-low {
+  background-color: #fff2d8;
+  color: #946b19;
+}

@@ -1,0 +1,196 @@
+/* HERO SECTION */
+.home-hero {
+  background-color: var(--sage-green);
+  padding: 75px 0;
+}
+
+.hero-content {
+  padding: 35px 45px 35px 15px;
+}
+
+.hero-label,
+.section-label {
+  color: var(--primary-green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  color: var(--dark-green);
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero-content h1 span {
+  color: var(--primary-green);
+}
+
+.hero-content p {
+  color: #62695f;
+  line-height: 1.8;
+  max-width: 480px;
+  margin-bottom: 30px;
+}
+
+.shop-btn,
+.cta-btn {
+  background-color: var(--primary-green);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.shop-btn:hover,
+.cta-btn:hover {
+  background-color: var(--dark-green);
+  color: white;
+}
+
+.hero-image-wrapper {
+  padding: 15px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* INTRODUCTION */
+.home-intro {
+  padding-top: 85px;
+  padding-bottom: 85px;
+  max-width: 850px;
+}
+
+.home-intro h2 {
+  color: var(--dark-green);
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.home-intro p {
+  color: #6c7169;
+  line-height: 1.9;
+}
+
+/* FEATURED PRODUCTS */
+.featured-section {
+  background-color: #fff;
+  padding: 75px 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  color: var(--dark-green);
+  margin-top: 10px;
+  font-weight: 650;
+}
+
+.view-all-link {
+  color: var(--primary-green);
+  font-weight: 600;
+}
+
+.product-card {
+  height: 100%;
+  background: white;
+}
+
+.product-image-wrapper {
+  overflow: hidden;
+  background-color: var(--sage-green);
+}
+
+.product-image {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.04);
+}
+
+.product-info {
+  padding: 18px 5px;
+}
+
+.product-info h5 {
+  color: var(--dark-green);
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.product-price {
+  color: var(--primary-green);
+  font-weight: 700;
+}
+
+.product-view-link {
+  color: var(--dark-green);
+  font-size: 20px;
+}
+
+/* CALL TO ACTION */
+.home-cta {
+  background-color: var(--sage-green);
+  padding: 75px 20px;
+}
+
+.home-cta h2 {
+  color: var(--dark-green);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.home-cta p {
+  color: #62695f;
+  margin-bottom: 25px;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  .home-hero {
+    padding: 45px 0;
+  }
+
+  .hero-content {
+    padding: 20px 15px;
+  }
+
+  .hero-image {
+    height: 300px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .product-image {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-heading {
+    flex-direction: column;
+  }
+}

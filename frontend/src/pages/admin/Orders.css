@@ -1,0 +1,80 @@
+
+/* ORDERS PAGE */
+
+.admin-orders-page {
+  color: var(--text-dark);
+}
+
+.order-stat-card {
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.order-stat-card p {
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.order-stat-card h3 {
+  color: var(--dark-green);
+  font-weight: 700;
+}
+
+.order-item-line {
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.order-payment-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+}
+
+.order-payment-status.paid {
+  background-color: #e5f2e5;
+  color: #387442;
+}
+
+.order-payment-status.pending {
+  background-color: #fff2d8;
+  color: #946b19;
+}
+
+.order-status-select {
+  min-width: 125px;
+}
+
+.order-status-select.pending {
+  border-color: #e5c77e;
+  color: #946b19;
+}
+
+.order-status-select.processing {
+  border-color: #9db9d8;
+  color: #35618d;
+}
+
+.order-status-select.shipped {
+  border-color: #b5a0d8;
+  color: #684a91;
+}
+
+.order-status-select.delivered {
+  border-color: #9ac69e;
+  color: #387442;
+}
+
+.order-status-select.cancelled {
+  border-color: #e0a0a0;
+  color: #a33c3c;
+}
+
+.order-status-select.confirmed { border-color: #9db9d8; color: #35618d; }
+.order-status-select.in_progress { border-color: #9db9d8; color: #35618d; }
+.order-status-select.ready { border-color: #b5a0d8; color: #684a91; }
+.order-status-select.completed { border-color: #9ac69e; color: #387442; }
+.order-status-select.cancelled { border-color: #e0a0a0; color: #a33c3c; }
