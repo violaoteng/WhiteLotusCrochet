@@ -31,12 +31,21 @@ environ.Env.read_env(BASE_DIR / '.env')
 DEBUG = env.bool('DEBUG', default=False)
 SECRET_KEY = env('SECRET_KEY')
 
-ALLOWED_HOSTS = [
-    'localhost',
-    '127.0.0.1',
-    'erupt-studio-vowel.ngrok-free.dev',
-]
+# ALLOWED_HOSTS = [
+#     'localhost',
+#     '127.0.0.1',
+#     'erupt-studio-vowel.ngrok-free.dev',
+# ]
 
+ALLOWED_HOSTS = env.list(
+    'ALLOWED_HOSTS',
+    default=['localhost', '127.0.0.1']
+)
+
+CORS_ALLOWED_ORIGINS = env.list(
+    'CORS_ALLOWED_ORIGINS',
+    default=['http://localhost:5173']
+)
 # Application definition
 
 INSTALLED_APPS = [
