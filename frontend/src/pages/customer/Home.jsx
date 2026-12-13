@@ -64,7 +64,7 @@ function Home() {
             <div className="col-lg-6">
               <div className="hero-image-wrapper">
                 <img
-                  src="/redbag.jpg"
+                  src="/greenbag.jpg"
                   alt="Handmade crochet collection"
                   className="hero-image"
                 />

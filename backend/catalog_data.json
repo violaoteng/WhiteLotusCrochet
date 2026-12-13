@@ -1,0 +1,134 @@
+[
+{
+  "model": "catalog.category",
+  "pk": 1,
+  "fields": {
+    "name": "Accessories",
+    "description": "Handmade crochet accessories",
+    "created_at": "2026-12-08T12:17:18.532Z"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 2,
+  "fields": {
+    "name": "Decor",
+    "description": "",
+    "created_at": "2026-12-12T14:05:41.897Z"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 3,
+  "fields": {
+    "name": "Garments",
+    "description": "",
+    "created_at": "2026-12-12T14:44:07.672Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "name": "Crochet Tote Bag",
+    "description": "A handmade crochet tote bag, perfect for everyday use.",
+    "price": "1200.00",
+    "image": "products/download_3.jpg",
+    "is_available": true,
+    "is_custom_order": false,
+    "created_at": "2026-12-08T22:46:08.899Z",
+    "updated_at": "2026-12-12T19:18:08.902Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 2,
+  "fields": {
+    "category": 1,
+    "name": "Crochet Shoulder Bag",
+    "description": "Shoulder bag perfect for your daily routine",
+    "price": "2000.00",
+    "image": "products/download_1.jpg",
+    "is_available": true,
+    "is_custom_order": true,
+    "created_at": "2026-12-12T19:16:43.762Z",
+    "updated_at": "2026-12-12T19:16:43.784Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 3,
+  "fields": {
+    "category": 1,
+    "name": "Crochet checkered Tote Bag",
+    "description": "A handmade crochet tote bag, perfect for everyday use.",
+    "price": "1400.00",
+    "image": "products/download_4.jpg",
+    "is_available": true,
+    "is_custom_order": true,
+    "created_at": "2026-12-12T19:20:56.612Z",
+    "updated_at": "2026-12-12T19:22:17.235Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 4,
+  "fields": {
+    "category": 1,
+    "name": "Crochet Hand Bag",
+    "description": "A handmade crochet bag, perfect for everyday use.",
+    "price": "1500.00",
+    "image": "products/Light_thick_crochet_shoulder_bag.jpg",
+    "is_available": true,
+    "is_custom_order": true,
+    "created_at": "2026-12-12T19:22:00.232Z",
+    "updated_at": "2026-12-12T19:22:00.232Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 5,
+  "fields": {
+    "category": 2,
+    "name": "Pillow",
+    "description": "Perferct design",
+    "price": "1000.00",
+    "image": "products/emma-shappley-aL2VXe-BuYE-unsplash.jpg",
+    "is_available": true,
+    "is_custom_order": false,
+    "created_at": "2026-12-12T19:26:37.409Z",
+    "updated_at": "2026-12-12T19:27:01.632Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 6,
+  "fields": {
+    "category": 2,
+    "name": "Custom mat",
+    "description": "Perfect Design",
+    "price": "1000.00",
+    "image": "products/stephanie-harvey-d916id9kurQ-unsplash.jpg",
+    "is_available": true,
+    "is_custom_order": true,
+    "created_at": "2026-12-12T19:27:45.509Z",
+    "updated_at": "2026-12-12T19:28:03.017Z"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 7,
+  "fields": {
+    "category": 3,
+    "name": "Blanket",
+    "description": "Perfect Sleep",
+    "price": "3000.00",
+    "image": "products/Crochet_2nd_Gingham_afgan.jpg",
+    "is_available": true,
+    "is_custom_order": false,
+    "created_at": "2026-12-12T19:28:49.225Z",
+    "updated_at": "2026-12-12T19:28:49.225Z"
+  }
+}
+]
