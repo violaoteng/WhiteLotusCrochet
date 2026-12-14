@@ -6,19 +6,21 @@
 }
 
 .admin-primary-btn {
-  background-color: var(--primary-green);
-  color: white;
+  background-color: var(--primary);
+  color: var(--white);
   border: none;
   border-radius: 7px;
   padding: 11px 18px;
+  transition: 0.3s ease;
 }
 
 .admin-primary-btn:hover {
-  background-color: var(--dark-green);
+  background-color: var(--primary-dark);
+  color: var(--white);
 }
 
 .admin-secondary-btn {
-  background-color: white;
+  background-color: var(--white);
   color: var(--text-dark);
   border: 1px solid #ddd;
   border-radius: 7px;
@@ -27,15 +29,15 @@
 
 .admin-form-card,
 .admin-table-card {
-  background-color: white;
-  border: 1px solid #eee;
+  background-color: var(--white);
+  border: 1px solid var(--mist);
   border-radius: 12px;
   padding: 25px;
 }
 
 .admin-form-card h5,
 .admin-table-card h5 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 600;
   margin-bottom: 20px;
 }
@@ -48,17 +50,17 @@
 
 .admin-form-card .form-control:focus,
 .admin-form-card .form-select:focus {
-  border-color: var(--primary-green);
-  box-shadow: 0 0 0 0.2rem rgba(85, 118, 83, 0.15);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(5, 149, 145, 0.15);
 }
 
 .product-count {
-  color: #777;
+  color: var(--text-muted);
   font-size: 0.9rem;
 }
 
 .admin-table-card .table th {
-  color: #777;
+  color: var(--text-muted);
   font-size: 0.85rem;
   white-space: nowrap;
 }
@@ -74,8 +76,8 @@
 }
 
 .product-stock-status.available {
-  background-color: #e5f2e5;
-  color: #387442;
+  background-color: var(--mist);
+  color: var(--primary-dark);
 }
 
 .product-stock-status.unavailable {
@@ -91,7 +93,7 @@
 }
 
 .edit-btn {
-  color: var(--primary-green);
+  color: var(--primary);
 }
 
 .delete-btn {

@@ -1,11 +1,13 @@
 
+/* ADMIN REPORTS */
+
 .admin-reports {
   width: 100%;
 }
 
 .reports-summary {
-  background: #fff;
-  border: 1px solid #eee;
+  background: var(--white);
+  border: 1px solid var(--mist);
   border-radius: 12px;
   padding: 22px;
 }
@@ -18,22 +20,22 @@
 
 .reports-summary i {
   font-size: 32px;
-  color:#387442;
+  color: var(--primary);
 }
 
 .reports-summary h5 {
   margin-bottom: 5px;
-  color: #333;
+  color: var(--primary-dark);
 }
 
 .reports-summary p {
   margin: 0;
-  color: #777;
+  color: var(--text-muted);
 }
 
 .report-card {
-  background: #fff;
-  border: 1px solid #eee;
+  background: var(--white);
+  border: 1px solid var(--mist);
   border-radius: 12px;
   padding: 24px;
   height: 100%;
@@ -51,8 +53,8 @@
   width: 52px;
   height: 52px;
   border-radius: 12px;
-  background: #f9eaf1;
-  color: #387442;
+  background: var(--mist);
+  color: var(--primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -62,25 +64,25 @@
 
 .report-card h5 {
   font-size: 17px;
-  color: #333;
+  color: var(--primary-dark);
   margin-bottom: 10px;
 }
 
 .report-card p {
   font-size: 13px;
-  color: #777;
+  color: var(--text-muted);
   line-height: 1.6;
   flex-grow: 1;
 }
 
 .report-card small {
-  color: #888;
+  color: var(--text-muted);
   margin-bottom: 18px;
 }
 
 .report-download-btn {
-  background: #387442;
-  color: white;
+  background: var(--primary);
+  color: var(--white);
   border: none;
   padding: 11px 14px;
   border-radius: 7px;
@@ -90,5 +92,7 @@
 }
 
 .report-download-btn:hover {
-  background: #387442;
+  background: var(--primary-dark);
+  color: var(--white);
 }
+

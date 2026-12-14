@@ -41,12 +41,12 @@ function Home() {
           <div className="row align-items-center">
             <div className="col-lg-6 hero-content">
               <span className="hero-label">
-                HANDMADE WITH LOVE
+                <h2>HANDMADE WITH LOVE.</h2>
               </span>
 
               <h1>
-                Beautifully handmade,
-                <span> just for you.</span>
+                Just for you.
+                <span></span>
               </h1>
 
               <p>
@@ -77,14 +77,14 @@ function Home() {
       {/* Introduction */}
       <section className="home-intro container text-center">
         <span className="section-label">WELCOME TO OUR SHOP</span>
-
-        <h2>Made by hand, made with heart.</h2>
+        <h2>Find your next favourite piece.</h2>
 
         <p>
           Every piece tells a story. Explore our collection of
           handmade crochet products, thoughtfully created to
           add a little warmth and personality to your everyday life.
         </p>
+        <Link to="/products" className="btn cta-btn"> Shop Now </Link>
       </section>
 
       {/* Featured Products */}
@@ -161,22 +161,6 @@ function Home() {
             </div>
           )}
 
-        </div>
-      </section>
-
-      {/* Call to Action */}
-      <section className="home-cta text-center">
-        <div className="container">
-          <h2>Find your next favourite piece.</h2>
-
-          <p>
-            Browse our handmade collection and discover
-            something you'll love.
-          </p>
-
-          <Link to="/products" className="btn cta-btn">
-            Shop Now
-          </Link>
         </div>
       </section>
 

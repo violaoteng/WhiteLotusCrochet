@@ -6,43 +6,43 @@
 }
 
 .admin-page-heading h2 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 700;
 }
 
 .admin-page-heading p {
-  color: #777;
+  color: var(--text-muted);
 }
 
 .dashboard-stat-card,
 .admin-dashboard-card {
-  background-color: white;
-  border: 1px solid #eee;
+  background-color: var(--white);
+  border: 1px solid var(--mist);
   border-radius: 12px;
   padding: 22px;
 }
 
 .dashboard-stat-card p {
-  color: #777;
+  color: var(--text-muted);
   margin-bottom: 8px;
 }
 
 .dashboard-stat-card h3 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-size: 1.5rem;
   font-weight: 700;
 }
 
 .dashboard-stat-card small {
-  color: #999;
+  color: var(--text-muted);
 }
 
 .dashboard-stat-icon {
   width: 48px;
   height: 48px;
   border-radius: 10px;
-  background-color: var(--sage-green);
-  color: var(--primary-green);
+  background-color: var(--mist);
+  color: var(--primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -50,17 +50,17 @@
 }
 
 .admin-dashboard-card h5 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 600;
 }
 
 .admin-dashboard-card a {
-  color: var(--primary-green);
+  color: var(--primary);
   font-size: 0.9rem;
 }
 
 .admin-dashboard-card .table th {
-  color: #777;
+  color: var(--text-muted);
   font-size: 0.85rem;
   font-weight: 600;
 }
@@ -76,8 +76,8 @@
 }
 
 .dashboard-order-status.delivered {
-  background-color: #e5f2e5;
-  color: #387442;
+  background-color: var(--mist);
+  color: var(--primary-dark);
 }
 
 .dashboard-order-status.processing {
@@ -95,17 +95,17 @@
   justify-content: space-between;
   align-items: center;
   padding: 14px 0;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--mist);
   gap: 10px;
 }
 
 .low-stock-item h6 {
   margin-bottom: 4px;
-  color: var(--dark-green);
+  color: var(--primary-dark);
 }
 
 .low-stock-item small {
-  color: #999;
+  color: var(--text-muted);
 }
 
 .low-stock,
@@ -125,16 +125,32 @@
 .admin-action-btn {
   display: inline-block;
   padding: 11px 16px;
-  border: 1px solid var(--primary-green);
+  border: 1px solid var(--primary);
   border-radius: 7px;
-  color: var(--primary-green);
+  color: var(--primary);
+  transition: 0.3s ease;
 }
 
 .admin-action-btn:hover {
-  background-color: var(--primary-green);
-  color: white;
+  background-color: var(--primary);
+  color: var(--white);
 }
 
-.dashboard-order-status.confirmed, .dashboard-order-status.in_progress, .dashboard-order-status.ready { background: #eaf0f8; color: #35618d; }
-.dashboard-order-status.completed { background: #e5f2e5; color: #387442; }
-.dashboard-order-status.cancelled { background: #fce8e8; color: #a33c3c; }
+/* ORDER STATUS VARIATIONS */
+
+.dashboard-order-status.confirmed,
+.dashboard-order-status.in_progress,
+.dashboard-order-status.ready {
+  background: #eaf0f8;
+  color: #35618d;
+}
+
+.dashboard-order-status.completed {
+  background: var(--mist);
+  color: var(--primary-dark);
+}
+
+.dashboard-order-status.cancelled {
+  background: #fce8e8;
+  color: #a33c3c;
+}

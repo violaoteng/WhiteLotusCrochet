@@ -1,6 +1,8 @@
+
 /* HERO SECTION */
+
 .home-hero {
-  background-color: var(--sage-green);
+  background-color: var(--mist);
   padding: 75px 0;
 }
 
@@ -10,14 +12,14 @@
 
 .hero-label,
 .section-label {
-  color: var(--primary-green);
+  color: var(--primary);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
 }
 
 .hero-content h1 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-size: clamp(38px, 5vw, 58px);
   font-weight: 700;
   line-height: 1.2;
@@ -25,11 +27,11 @@
 }
 
 .hero-content h1 span {
-  color: var(--primary-green);
+  color: var(--primary);
 }
 
 .hero-content p {
-  color: #62695f;
+  color: var(--text-muted);
   line-height: 1.8;
   max-width: 480px;
   margin-bottom: 30px;
@@ -37,8 +39,8 @@
 
 .shop-btn,
 .cta-btn {
-  background-color: var(--primary-green);
-  color: white;
+  background-color: var(--primary);
+  color: var(--white);
   padding: 13px 25px;
   border-radius: 4px;
   transition: 0.3s ease;
@@ -46,8 +48,8 @@
 
 .shop-btn:hover,
 .cta-btn:hover {
-  background-color: var(--dark-green);
-  color: white;
+  background-color: var(--primary-dark);
+  color: var(--white);
 }
 
 .hero-image-wrapper {
@@ -62,6 +64,7 @@
 }
 
 /* INTRODUCTION */
+
 .home-intro {
   padding-top: 85px;
   padding-bottom: 85px;
@@ -69,19 +72,20 @@
 }
 
 .home-intro h2 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-size: 34px;
   margin: 15px 0;
 }
 
 .home-intro p {
-  color: #6c7169;
+  color: var(--text-muted);
   line-height: 1.9;
 }
 
 /* FEATURED PRODUCTS */
+
 .featured-section {
-  background-color: #fff;
+  background-color: var(--white);
   padding: 75px 0;
 }
 
@@ -93,24 +97,24 @@
 }
 
 .section-heading h2 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   margin-top: 10px;
   font-weight: 650;
 }
 
 .view-all-link {
-  color: var(--primary-green);
+  color: var(--primary);
   font-weight: 600;
 }
 
 .product-card {
   height: 100%;
-  background: white;
+  background: var(--white);
 }
 
 .product-image-wrapper {
   overflow: hidden;
-  background-color: var(--sage-green);
+  background-color: var(--mist);
 }
 
 .product-image {
@@ -129,39 +133,41 @@
 }
 
 .product-info h5 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-size: 17px;
   margin-bottom: 15px;
 }
 
 .product-price {
-  color: var(--primary-green);
+  color: var(--primary);
   font-weight: 700;
 }
 
 .product-view-link {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-size: 20px;
 }
 
 /* CALL TO ACTION */
+
 .home-cta {
-  background-color: var(--sage-green);
+  background-color: var(--mist);
   padding: 75px 20px;
 }
 
 .home-cta h2 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 700;
   margin-bottom: 15px;
 }
 
 .home-cta p {
-  color: #62695f;
+  color: var(--text-muted);
   margin-bottom: 25px;
 }
 
 /* RESPONSIVENESS */
+
 @media (max-width: 768px) {
   .home-hero {
     padding: 45px 0;

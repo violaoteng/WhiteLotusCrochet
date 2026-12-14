@@ -1,4 +1,60 @@
+:root {
+  --primary: #059591;
+  --primary-dark: #064E4B;
+  --primary-light: #32AAA4;
+  --aqua: #9BD9D3;
+  --mist: #DDF1EE;
+  --background: #F7FBFA;
+  --white: #FFFFFF;
 
+  --text-dark: #173C3A;
+  --text-muted: #718986;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--background);
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar-brand {
+  color: var(--primary-dark);
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: var(--text-dark);
+}
+
+.nav-link.active {
+  color: var(--primary) !important;
+  font-weight: 600;
+}
+
+.customer-footer {
+  background-color: var(--mist);
+  color: var(--primary-dark);
+}
+
+.customer-footer a {
+  color: var(--primary-dark);
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.customer-footer a:hover {
+  color: var(--primary);
+}
+/* 
 :root {
   --primary-green: #557653;
   --dark-green: #344d35;
@@ -49,4 +105,4 @@ a {
 
 .customer-footer a:hover {
   color: var(--primary-green);
-}
+} */

@@ -6,19 +6,19 @@
 }
 
 .inventory-stat-card {
-  background-color: white;
-  border: 1px solid #eee;
+  background-color: var(--white);
+  border: 1px solid var(--mist);
   border-radius: 12px;
   padding: 22px;
 }
 
 .inventory-stat-card p {
-  color: #777;
+  color: var(--text-muted);
   margin-bottom: 8px;
 }
 
 .inventory-stat-card h3 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 700;
 }
 
@@ -30,8 +30,8 @@
 }
 
 .inventory-status.stock-good {
-  background-color: #e5f2e5;
-  color: #387442;
+  background-color: var(--mist);
+  color: var(--primary-dark);
 }
 
 .inventory-status.stock-low {

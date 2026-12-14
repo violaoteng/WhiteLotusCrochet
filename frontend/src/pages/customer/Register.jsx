@@ -1,23 +1,23 @@
+import { useState } from "react";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 
-import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
-
-import { registerUser } from '../../services/api';
+import { registerUser } from "../../services/api";
 
 function Register() {
   const navigate = useNavigate();
 
   const [formData, setFormData] = useState({
-    username: '',
-    fullName: '',
-    email: '',
-    phone_number: '',
-    password: '',
-    confirmPassword: '',
+    username: "",
+    fullName: "",
+    email: "",
+    phone_number: "",
+    password: "",
+    confirmPassword: "",
   });
 
-  const [error, setError] = useState('');
-  const [success, setSuccess] = useState('');
+  const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
+  const location = useLocation();
   const [loading, setLoading] = useState(false);
 
   const handleChange = (e) => {
@@ -28,7 +28,7 @@ function Register() {
       [name]: value,
     });
 
-    setError('');
+    setError("");
   };
 
   const validateForm = () => {
@@ -43,43 +43,43 @@ function Register() {
 
     // Username validation
     if (/\s/.test(username.trim())) {
-      return 'Username cannot contain spaces.';
+      return "Username cannot contain spaces.";
     }
 
     // Full name validation
     const nameParts = fullName.trim().split(/\s+/);
 
     if (nameParts.length < 2) {
-      return 'Please enter your first and last name.';
+      return "Please enter your first and last name.";
     }
 
     if (!/^[A-Za-zÀ-ÿ]+(?:[ '-][A-Za-zÀ-ÿ]+)*$/.test(fullName.trim())) {
-      return 'Full name can only contain letters, spaces, hyphens and apostrophes.';
+      return "Full name can only contain letters, spaces, hyphens and apostrophes.";
     }
 
     // Email validation
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!emailPattern.test(email.trim())) {
-      return 'Please enter a valid email address.';
+      return "Please enter a valid email address.";
     }
 
     // Kenyan phone number validation
-    const phone = phone_number.replace(/[\s-]/g, '');
+    const phone = phone_number.replace(/[\s-]/g, "");
 
     const phonePattern = /^(?:07|01)\d{8}$|^254(?:7|1)\d{8}$/;
 
     if (!phonePattern.test(phone)) {
-      return 'Enter a valid Kenyan phone number (07XXXXXXXX, 01XXXXXXXX or 254XXXXXXXXX).';
+      return "Enter a valid Kenyan phone number (07XXXXXXXX, 01XXXXXXXX or 254XXXXXXXXX).";
     }
 
     // Password validation
     if (password.length < 8) {
-      return 'Password must contain at least 8 characters.';
+      return "Password must contain at least 8 characters.";
     }
 
     if (password !== confirmPassword) {
-      return 'Passwords do not match.';
+      return "Passwords do not match.";
     }
 
     return null;
@@ -88,8 +88,8 @@ function Register() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    setError('');
-    setSuccess('');
+    setError("");
+    setSuccess("");
 
     const validationError = validateForm();
 
@@ -103,9 +103,9 @@ function Register() {
     const userData = {
       username: formData.username.trim(),
       first_name: nameParts[0],
-      last_name: nameParts.slice(1).join(' '),
+      last_name: nameParts.slice(1).join(" "),
       email: formData.email.trim(),
-      phone_number: formData.phone_number.replace(/[\s-]/g, ''),
+      phone_number: formData.phone_number.replace(/[\s-]/g, ""),
       password: formData.password,
     };
 
@@ -114,15 +114,18 @@ function Register() {
     try {
       const response = await registerUser(userData);
 
-      setSuccess(response.message || 'Account created successfully!');
+      setSuccess(response.message || "Account created successfully!");
 
       setTimeout(() => {
-        navigate('/login');
+        navigate("/login", {
+          replace: true,
+          state: {
+            from: location.state?.from || "/",
+          },
+        });
       }, 1500);
-
     } catch (err) {
-      setError(err.message || 'Registration failed.');
-
+      setError(err.message || "Registration failed.");
     } finally {
       setLoading(false);
     }
@@ -131,28 +134,16 @@ function Register() {
   return (
     <div className="container auth-page py-5">
       <div className="auth-card mx-auto">
-
         <div className="text-center mb-4">
           <h2>Create an Account</h2>
-          <p>
-            Join WhiteLotusCrochet and explore our handmade collection.
-          </p>
+          <p>Join WhiteLotusCrochet and explore our handmade collection.</p>
         </div>
 
-        {error && (
-          <div className="alert alert-danger">
-            {error}
-          </div>
-        )}
+        {error && <div className="alert alert-danger">{error}</div>}
 
-        {success && (
-          <div className="alert alert-success">
-            {success}
-          </div>
-        )}
+        {success && <div className="alert alert-success">{success}</div>}
 
         <form onSubmit={handleSubmit}>
-
           <div className="mb-3">
             <label className="form-label">Username</label>
             <input
@@ -208,7 +199,8 @@ function Register() {
               required
             />
             <small className="text-muted">
-              Use 10 digits starting with 07 or 01, or 12 digits starting with 254.
+              Use 10 digits starting with 07 or 01, or 12 digits starting with
+              254.
             </small>
           </div>
 
@@ -243,16 +235,13 @@ function Register() {
             className="btn auth-btn w-100"
             disabled={loading}
           >
-            {loading ? 'Creating Account...' : 'Create Account'}
+            {loading ? "Creating Account..." : "Create Account"}
           </button>
-
         </form>
 
         <p className="auth-switch text-center mt-4">
-          Already have an account?{' '}
-          <Link to="/login">Login</Link>
+          Already have an account? <Link to="/login">Login</Link>
         </p>
-
       </div>
     </div>
   );

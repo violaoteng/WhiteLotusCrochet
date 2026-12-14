@@ -6,19 +6,19 @@
 }
 
 .payment-stat-card {
-  background-color: white;
-  border: 1px solid #eee;
+  background-color: var(--white);
+  border: 1px solid var(--mist);
   border-radius: 12px;
   padding: 22px;
 }
 
 .payment-stat-card p {
-  color: #777;
+  color: var(--text-muted);
   margin-bottom: 8px;
 }
 
 .payment-stat-card h3 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 700;
   font-size: 1.5rem;
 }
@@ -31,8 +31,8 @@
 }
 
 .payment-record-status.succeeded {
-  background-color: #e5f2e5;
-  color: #387442;
+  background-color: var(--mist);
+  color: var(--primary-dark);
 }
 
 .payment-record-status.pending {

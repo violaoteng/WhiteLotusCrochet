@@ -1,48 +1,51 @@
 
+/* CART PAGE */
+
 .cart-page {
   color: var(--text-dark);
 }
 
 .cart-heading h1 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 700;
 }
 
 .cart-heading p {
-  color: #777;
+  color: var(--text-muted);
 }
 
 .empty-cart {
-  background-color: white;
+  background-color: var(--white);
   border-radius: 12px;
 }
 
 .empty-cart-icon {
   font-size: 55px;
-  color: var(--primary-green);
+  color: var(--primary);
   display: block;
   margin-bottom: 15px;
 }
 
 .empty-cart h3 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
 }
 
 .continue-shopping-btn,
 .checkout-btn {
-  background-color: var(--primary-green);
-  color: white;
+  background-color: var(--primary);
+  color: var(--white);
   padding: 12px 20px;
+  transition: 0.3s ease;
 }
 
 .continue-shopping-btn:hover,
 .checkout-btn:hover {
-  background-color: var(--dark-green);
-  color: white;
+  background-color: var(--primary-dark);
+  color: var(--white);
 }
 
 .cart-item {
-  background-color: white;
+  background-color: var(--white);
   padding: 18px 10px;
   border-radius: 10px;
 }
@@ -55,18 +58,18 @@
 }
 
 .cart-item h5 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-size: 1rem;
 }
 
 .cart-item-category {
-  color: #888;
+  color: var(--text-muted);
   font-size: 0.85rem;
   margin-bottom: 5px;
 }
 
 .cart-item-price {
-  color: var(--primary-green);
+  color: var(--primary);
   font-weight: 600;
 }
 
@@ -81,39 +84,39 @@
   width: 30px;
   height: 30px;
   border: 1px solid #ddd;
-  background: white;
+  background: var(--white);
   border-radius: 5px;
 }
 
 .quantity-btn:hover {
-  background-color: var(--sage-green);
+  background-color: var(--mist);
 }
 
 .continue-shopping-link {
   display: inline-block;
-  color: var(--dark-green);
+  color: var(--primary-dark);
   margin-top: 15px;
 }
 
 .cart-summary {
-  background-color: white;
+  background-color: var(--white);
   padding: 25px;
   border-radius: 10px;
-  border: 1px solid #eee;
+  border: 1px solid var(--mist);
 }
 
 .cart-summary h4 {
-  color: var(--dark-green);
+  color: var(--primary-dark);
   font-weight: 600;
 }
 
 .cart-note {
-  color: #888;
+  color: var(--text-muted);
   font-size: 0.85rem;
 }
 
 .cart-total {
-  color: var(--primary-green);
+  color: var(--primary);
   font-size: 1.2rem;
 }
 
@@ -130,3 +133,4 @@
     font-size: 0.9rem;
   }
 }
+
