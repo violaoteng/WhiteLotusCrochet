@@ -8,6 +8,7 @@ const links = [
   { path: '/admin/customers', label: 'Customers', icon: 'bi-people' },
   { path: '/admin/orders', label: 'Orders', icon: 'bi-cart-check' },
   { path: '/admin/payments', label: 'Payments', icon: 'bi-credit-card' },
+  { path: '/admin/reports', label: 'Reports', icon: 'bi-file-earmark-bar-graph' },
 ];
 
 function Sidebar() {

@@ -19,6 +19,7 @@ import Inventory from './pages/admin/Inventory';
 import Customers from './pages/admin/Customers';
 import Orders from './pages/admin/Orders';
 import Payments from './pages/admin/Payments';
+import Reports from './pages/admin/Reports';
 import './App.css';
 
 function PagePlaceholder({ title }) {
@@ -48,6 +49,7 @@ function App() {
               <Route path="customers" element={<Customers />} />
               <Route path="orders" element={<Orders />} />
               <Route path="payments" element={<Payments />} />
+              <Route path="reports" element={<Reports />} />
             </Route>
           </Route>
           <Route path="*" element={<PagePlaceholder title="Page Not Found" />} />
